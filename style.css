@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; 
+    line-height: 1.6;
+}
+
+
+.container {
+    width: 900px;
+    min-height: 1100px;
+    margin: 40px auto;
+    display: flex; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    background-color: rgb(255, 255, 255);
+}
+
+.sidebar {
+    width: 35%;
+    padding: 30px;
+    background-color: #CCCCCC;
+    color: rgb(0, 0, 0);
+}
+
+.sidebar h2 {
+    color: #333333;
+    border-bottom: 2px solid #666666;
+    padding-bottom: 5px;
+    margin-top: 30px;
+}
+
+.profile-info h1 {
+    font-size: 2em;
+    margin-bottom: 5px;
+}
+
+.profile-info .title {
+    font-weight: 300;
+    font-style: italic;
+    opacity: 0.9;
+}
+
+.contact-section ul, .skills-section ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+}
+
+.contact-section li, .skills-section li {
+    margin-bottom: 8px;
+    font-size: 0.95em;
+}
+
+.contact-section .icon {
+    margin-right: 10px;
+}
+
+/* KOLOM KANAN (KONTEN UTAMA) */
+.main-content {
+    width: 65%;
+    padding: 30px;
+}
+
+.main-content h2 {
+    color: #333;
+    border-bottom: 2px solid #ccc;
+    padding-bottom: 5px;
+    margin-top: 25px;
+}
+
+/* Gaya untuk detail pengalaman dan pendidikan */
+.item {
+    margin-bottom: 20px;
+}
+
+.item h3 {
+    margin-top: 0;
+    margin-bottom: 5px;
+    color: #000000;
+}
+
+.item .date, .item .university {
+    font-size: 0.9em;
+    font-style: italic;
+    color: #666;
+    margin-bottom: 5px;
+}
+
+.experience ul {
+    padding-left: 20px;
+}
